@@ -8,6 +8,16 @@
 
 **Intelligence without dependence. Build big. Run small. Learn continuously.**
 <p align="center">
+  <a href="https://github.com/Snackman92/tina-the-tiny-releases/releases/download/v0.1.0-beta.1/TinaTheTiny-v0.1.0-beta.1-Windows-x64.zip">
+    <img src="https://img.shields.io/badge/DOWNLOAD_TINA-WINDOWS_X64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tina">
+  </a>
+</p>
+
+<p align="center">
+  v0.1.0-beta.1 · Free · 35.55 MB
+</p>
+
+<p align="center">
   <a href="https://buymeacoffee.com/xerooza">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee">
   </a>
