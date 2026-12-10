@@ -3,6 +3,12 @@
 ### Tiny by design. Powerful through experience.
 
 **Intelligence without dependence. Build big. Run small. Learn continuously.**
+<p align="center">
+  <a href="https://buymeacoffee.com/xerooza">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee">
+  </a>
+</p>
+
 
 ---
 
