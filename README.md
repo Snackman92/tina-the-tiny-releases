@@ -1,4 +1,8 @@
 # TINA THE TINY
+<p align="center">
+  <img src="./Tina.png" width="220" alt="Tina the Tiny">
+</p>
+
 
 ### Tiny by design. Powerful through experience.
 
