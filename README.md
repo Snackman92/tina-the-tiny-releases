@@ -13,6 +13,23 @@
   </a>
 </p>
 
+> [!IMPORTANT]
+> **🚧 Experimental Beta — Your Feedback Matters!**
+>
+> Tina the Tiny is an independent passion project currently in experimental beta.
+>
+> Bugs, limitations and unexpected behaviour may occur.
+>
+> I genuinely welcome all feedback, suggestions, bug reports and honest opinions — both positive and negative.
+>
+> Every suggestion helps shape Tina's future.
+>
+> [💬 Share your feedback here](https://github.com/Snackman92/tina-the-tiny-releases/issues)
+>
+> Thank you for being part of Tina's journey!
+>
+> — Robin Engholm 💙
+
 
 ---
 
