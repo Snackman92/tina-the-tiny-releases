@@ -8,13 +8,13 @@
 
 **Intelligence without dependence. Build big. Run small. Learn continuously.**
 <p align="center">
-  <a href="https://github.com/Snackman92/tina-the-tiny-releases/releases/download/v0.1.0-beta.1/TinaTheTiny-v0.1.0-beta.1-Windows-x64.zip">
+  <a href="https://github.com/Snackman92/tina-the-tiny-releases/releases">
     <img src="https://img.shields.io/badge/DOWNLOAD_TINA-WINDOWS_X64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tina">
   </a>
 </p>
 
 <p align="center">
-  v0.1.0-beta.1 · Free · 35.55 MB
+  Windows x64 · Free · Experimental beta
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@ Integration compatibility may vary depending on client versions during the beta.
 
 [View releases and downloads](https://github.com/Snackman92/tina-the-tiny-releases/releases)
 
-The first public beta is currently being prepared.
+Download the Windows x64 ZIP under **Assets** on the newest beta release.
 
 ## Getting started
 
